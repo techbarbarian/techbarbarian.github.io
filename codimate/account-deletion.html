@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>코디메이트 계정 삭제 요청 안내</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="doc-header">
+      <p class="site-name"><a href="index.html">코디메이트</a></p>
+      <h1>코디메이트 계정과 데이터 삭제</h1>
+    </header>
+
+    <p>코디메이트(개발자: tech barbarian)의 계정과 데이터를 지우는 방법입니다.</p>
+
+    <section id="s1">
+      <h2>1. 앱에서 바로 삭제하기 (권장)</h2>
+      <ol>
+        <li>코디메이트 앱을 엽니다.</li>
+        <li><strong>설정 &gt; 계정 삭제</strong>로 들어갑니다.</li>
+        <li>지워지는 정보를 확인하고 "되돌릴 수 없다는 것을 확인했어요"에 체크한 뒤 <strong>계정 삭제</strong>를 누릅니다.</li>
+      </ol>
+      <p>중간에 실패하면 다시 누르세요. 이미 지운 정보는 건너뛰고 남은 정보부터 이어서 지웁니다.</p>
+    </section>
+
+    <section id="s2">
+      <h2>2. 앱 없이 삭제 요청하기</h2>
+      <p>앱을 지웠거나 쓸 수 없으면 이메일로 요청할 수 있습니다.</p>
+      <ol>
+        <li><strong>코디메이트에 가입한 구글 계정의 Gmail 주소에서</strong> <a href="mailto:techbarbarian.studio@gmail.com">techbarbarian.studio@gmail.com</a>으로 메일을 보내 주세요.
+          <ul>
+            <li>제목: <code>코디메이트 계정 삭제 요청</code></li>
+            <li>본문: "코디메이트 계정 삭제를 요청합니다." (다른 개인정보는 적지 않아도 됩니다)</li>
+          </ul>
+        </li>
+        <li>본인 확인을 위해 운영자가 가입한 구글 계정 주소로 확인 메일을 보냅니다. <strong>그 메일에 "삭제에 동의합니다"라고 회신해 주시면</strong> 삭제를 진행합니다. 다른 주소에서 요청하셨다면 가입한 주소로 확인 메일을 보내 드립니다.</li>
+        <li>요청을 받은 날부터 10일 안에 삭제하고, 같은 주소로 결과를 알려 드립니다.</li>
+      </ol>
+      <p>삭제 요청 메일과 확인 메일은 처리 결과를 확인할 수 있도록 처리 완료 후 1년 동안 보관한 뒤 지웁니다.</p>
+    </section>
+
+    <section id="s3">
+      <h2>3. 지워지는 정보</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">정보</th><th scope="col">내용</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>계정</td><td>코디메이트 로그인 계정(구글 계정과의 연결)</td></tr>
+            <tr><td>프로필</td><td>성별, 키, 체형, 지역, 선호 스타일, 동의 기록</td></tr>
+            <tr><td>옷장</td><td>등록한 옷과 옷 정보, 옷 사진·택 사진(축소본 포함)</td></tr>
+            <tr><td>취향</td><td>직접 고른 취향, 사진에서 찾은 취향, 뺀 취향 기록, 취향 사진 사용 기록</td></tr>
+            <tr><td>추천 기록</td><td>받은 코디 추천</td></tr>
+            <tr><td>피드백</td><td>맘에 들어요·별로예요 의견과 그로 인해 만든 피할 조합</td></tr>
+            <tr><td>이용 기록</td><td>이용 한도 기록, 요청 처리 기록</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="s4">
+      <h2>4. 지워지지 않거나 잠시 남는 정보</h2>
+      <div class="table-wrap wide">
+        <table>
+          <thead>
+            <tr><th scope="col">정보</th><th scope="col">남는 방식</th><th scope="col">기간</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>구글 계정</td><td>코디메이트는 구글 계정을 지우지 않습니다</td><td>—</td></tr>
+            <tr><td>이용 통계</td><td>이용 기록과 AI 이용 비용 기록에서 사용자 ID를 지워, 누구의 기록인지 알 수 없는 통계로만 남습니다</td><td>이용 기록 원본은 생성 후 1년 뒤 날짜별 건수로만 남음. AI 이용 비용 기록은 생성 후 1년 뒤 삭제(하루 비용 합계만 남음)</td></tr>
+            <tr><td>백업</td><td>삭제 전에 만든 암호화 백업에 남아 있다가 자동으로 지워집니다. 백업은 데이터 복구에만 씁니다</td><td>최대 30일</td></tr>
+            <tr><td>서버 접속 기록</td><td>서버와 인증 서비스가 남긴 요청 기록(접속 IP 주소, 기기 정보, 시각 등)은 계정과 따로 보관되다가 자동으로 지워집니다</td><td>서버 기록(서울 리전) 30일, 인증 서비스 기록 최대 7일. 업체 내부 시스템 기록은 업체 정책에 따라 더 길 수 있음</td></tr>
+            <tr><td>AI 업체 보관분</td><td>탈퇴 전 AI 기능에 보낸 정보는 AI 업체(Anthropic, 미국에서 처리·보관)가 자체 정책에 따라 지웁니다</td><td>받은 뒤 30일 안(정책 위반 검토 대상이면 최대 2년)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>같은 구글 계정으로 다시 가입하면 이전 정보가 없는 새 계정이 됩니다.</p>
+    </section>
+
+    <section id="s5">
+      <h2>5. 계정은 두고 일부만 지우기</h2>
+      <p>앱에서 다음을 바로 지울 수 있습니다.</p>
+      <ul>
+        <li>옷·옷 사진: 옷장에서 옷을 열고 삭제</li>
+        <li>취향: 설정 &gt; 취향 초기화</li>
+        <li>피드백: 추천 결과에서 의견 취소</li>
+      </ul>
+      <p>문의: <a href="mailto:techbarbarian.studio@gmail.com">techbarbarian.studio@gmail.com</a> · 개인정보 처리방침: <a href="https://techbarbarian.github.io/codimate/privacy.html">https://techbarbarian.github.io/codimate/privacy.html</a></p>
+    </section>
+
+    <footer class="doc-footer">
+      <ul>
+        <li><a href="terms.html">이용약관</a></li>
+        <li><a href="privacy.html">개인정보 처리방침</a></li>
+        <li><a href="overseas.html">개인정보 국외 이전 안내</a></li>
+        <li><a href="account-deletion.html">계정 삭제 요청 안내</a></li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>

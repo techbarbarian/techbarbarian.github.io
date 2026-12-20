@@ -1,0 +1,247 @@
+/* 코디메이트 약관·처리방침 게시 페이지 공통 스타일.
+   외부 폰트·CDN을 쓰지 않으려고 기기 기본 한글 글꼴만 지정합니다(GitHub Pages 정적 게시, 추적 없음). */
+
+:root {
+  --text: #1f2328;
+  --muted: #59636e;
+  --bg: #ffffff;
+  --surface: #f6f8fa;
+  --border: #d1d9e0;
+  --link: #0a58ca;
+  --note-bg: #fff8e1;
+  --note-border: #e0b000;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e6edf3;
+    --muted: #9198a1;
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #3d444d;
+    --link: #6cb6ff;
+    --note-bg: #2b2410;
+    --note-border: #a88a2a;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR",
+    "Noto Sans CJK KR", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  /* 한국어는 어절 단위로 줄을 바꿔야 읽기 쉽습니다. 긴 주소·이메일은 넘치지 않게 끊습니다. */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 4rem;
+}
+
+header.doc-header {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+}
+
+.site-name {
+  margin: 0 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-name a {
+  color: inherit;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.4;
+}
+
+.doc-meta {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+h2 {
+  margin: 2.25rem 0 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+
+h3 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+p,
+ul,
+ol {
+  margin: 0.5rem 0 1rem;
+}
+
+ul,
+ol {
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.25rem 0;
+}
+
+li > ul,
+li > ol {
+  margin: 0.25rem 0;
+}
+
+a {
+  color: var(--link);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+code {
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+  background: var(--surface);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+/* 표는 좁은 화면에서 본문을 밀지 않도록 가로로만 스크롤합니다. */
+.table-wrap {
+  margin: 0.75rem 0 1.25rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.table-wrap.wide table {
+  min-width: 56rem;
+}
+
+th,
+td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--surface);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+.note {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--note-border);
+  border-radius: 4px;
+  background: var(--note-bg);
+}
+
+.doc-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.doc-list li {
+  margin: 0.75rem 0;
+}
+
+.doc-list a {
+  display: block;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.doc-list a:hover {
+  background: var(--surface);
+}
+
+footer.doc-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+footer.doc-footer ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+footer.doc-footer li {
+  display: inline-block;
+  margin: 0 1rem 0.25rem 0;
+}
+
+@media (min-width: 40rem) {
+  main {
+    padding: 2.5rem 1.5rem 5rem;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+}
+
+@media print {
+  .doc-footer {
+    display: none;
+  }
+
+  .table-wrap {
+    overflow: visible;
+  }
+
+  table {
+    min-width: 0;
+  }
+}
